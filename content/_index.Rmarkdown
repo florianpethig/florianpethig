@@ -42,7 +42,9 @@ My projects have received funding from the Dutch Research Council (NWO), the Ger
 
 [Franchising Defrosts: The Impact of Ownership Structure on Service Availability](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6504158) <br /> [Yash Babar](https://sites.google.com/view/yash-babar/home), [Xabier Barriola](https://www.xabierbarriola.com), [Ulrich Laitenberger](https://www.ulrich-laitenberger.com), and Florian Pethig <br /> Reject and Resubmit at ***Management Science***
 
-[Unexpected Monetary Incentives and User-Generated Content on Digital Platforms](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6429679) <br /> Florian Pethig, [Kai-Lung Hui](https://klhui.people.ust.hk), and [Andreas Lanz](https://wwz.unibas.ch/de/personen/andreas-lanz/)
+Recruited into Competition: Content Creation and Peer Evaluation in an Unannounced Tournament <br /> Florian Pethig, [Kai-Lung Hui](https://klhui.people.ust.hk), and [Andreas Lanz](https://wwz.unibas.ch/de/personen/andreas-lanz/)
+
+[Safety as Strategy: Consumer Protection and Platform Leakage](https://ideas.repec.org/p/net/wpaper/2607.html) <br /> [Ehsan Sabzizadeh](https://www.ehsansabzizadeh.com), [Ulrich Laitenberger](https://www.ulrich-laitenberger.com), and Florian Pethig
 
 
 </div>
