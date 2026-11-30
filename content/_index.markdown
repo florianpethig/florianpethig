@@ -3,7 +3,7 @@ title: Home
 ---
 
 <div class="sidebar">
-  <img class="sidebar-photo" src="avatar_old.jpeg" alt="Florian Pethig">
+  <img class="sidebar-photo" src="avatar.jpeg" alt="Florian Pethig">
   <div class="sidebar-info">
     <p class="sidebar-name">Florian Pethig</p>
     <p>Associate Professor<br>
@@ -18,11 +18,11 @@ title: Home
 
 <div class="bio">
 
-I am an Associate Professor of Information Systems at <a href="https://www.tilburguniversity.edu">Tilburg University</a>. I received my PhD from the <a href="https://www.uni-mannheim.de/en/">University of Mannheim</a>. Previously, I worked as a business data analyst at <a href="https://www.zerog.aero">zeroG</a> (<a href="https://www.lufthansagroup.com/">Lufthansa Group</a>). My research focuses on digital platforms, user-generated content, and the societal impact of IT.
+I am an Associate Professor of Information Systems at <a href="https://www.tilburguniversity.edu">Tilburg University</a>. I received my PhD from the <a href="https://www.uni-mannheim.de/en/">University of Mannheim</a>. Previously, I worked as a business data analyst at <a href="https://www.zerog.aero">zeroG</a> (<a href="https://www.lufthansagroup.com/">Lufthansa Group</a>). My research focuses on digital platforms, information privacy, and digital transformation in organizations.
 
-My work is published or forthcoming in leading journals, including <i>Information Systems Research</i>, <i>MIS Quarterly</i>, and <i>Journal of the Association for Information Systems</i>. It has also been presented at premier conferences across information systems and marketing, such as ICIS, SCECR, WISE, and the Marketing Science Conference.
+My work is published or forthcoming in leading journals, including <i>Information Systems Research</i>, <i>MIS Quarterly</i>, <i>Journal of Business Ethics</i>, and <i>Journal of the Association for Information Systems</i>. It has also been presented at premier conferences across information systems and marketing, such as ICIS, SCECR, WISE, and the Marketing Science Conference.
 
-My projects have received funding from the Dutch Research Council (NWO), the German Academic Exchange Service (DAAD), the Joachim Herz Foundation, and Wikimedia Deutschland. In 2023, I received the [Best Associate Editor Award](/awards/ae_ecis2023.png) at ECIS. I regularly serve as a reviewer for leading journals in information systems and management, including <i>Management Science</i>, <i>MIS Quarterly</i>, and <i>Information Systems Research</i>.
+My projects have received funding from the Dutch Research Council (NWO), the German Academic Exchange Service (DAAD), the NET Institute, the Joachim Herz Foundation, and Wikimedia Deutschland. In 2026, I received the [TiSEM Excellent Teacher award](/awards/excellent_teacher.pdf) for my course Enterprise Architecture as a Business Strategy. In 2023, I received the [Best Associate Editor Award](/awards/ae_ecis2023.png) at ECIS, where I now serve as Track Chair. I regularly serve as a reviewer for leading journals in information systems and management, including <i>Management Science</i>, <i>MIS Quarterly</i>, and <i>Information Systems Research</i>.
 
 </div>
 
